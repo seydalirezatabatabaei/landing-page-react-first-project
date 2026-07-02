@@ -1,0 +1,46 @@
+.main-card{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    padding: 15px 30px;
+}
+
+.card-container{
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: start;
+    gap: 9px;
+}
+.title{
+    color: rgb(3, 2, 4);
+    font-weight: 600;
+    font-size: 24px;
+   
+}
+
+.description{
+    color: rgba(0, 0, 0, 0.707);
+    font-weight: 500;
+    font-size: 18px;
+    
+}
+
+.detail-container{
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+}
+
+.detail{
+    background-color: rgba(1, 69, 255, 0.147);
+    border-radius: 20px;
+    padding: 6px;
+    color: rgb(29, 18, 248);
+}
+
+.img-container{
+    border-radius: 10px;
+    width: 100%;
+    
+}
