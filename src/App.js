@@ -1,11 +1,16 @@
-import logo from './logo.svg';
+
 import './App.css';
+import Header from './component/header/Header';
+
 
 import Hero from './component/hero/Hero';
 
 function App() {
   return (
-    <div className="App">
+    
+   <div className='main'>
+    <Header/>
+   
      <Hero/>
     </div>
   );
