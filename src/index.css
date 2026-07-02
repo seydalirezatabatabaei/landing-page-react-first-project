@@ -1,13 +1,156 @@
-body {
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+* {
   margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
-    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
-    sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Inter', sans-serif; 
 }
 
-code {
-  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
-    monospace;
+
+.portfolio-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  
+  
 }
+.imgsrc{
+    display: flex;
+    width: 298px;
+    border-radius: 136px
+}
+
+.profile-card {
+  background-color: #ebebeb;
+      max-width: 1365px;
+    min-width: 500px;
+    height: 100vh;
+
+  
+  padding: 3rem; /* p-12 */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  
+}
+
+
+@media (min-width: 768px) {
+  .profile-card {
+    flex-direction: row;
+  }
+}
+
+
+.profile-content {
+        text-align: justify;
+  width: 100%;
+}
+
+@media (min-width: 768px) {
+  .profile-content {
+    width: 60%; /* md:w-3/5 */
+  }
+}
+
+.greeting-text {
+  font-size: 1.25rem; /* text-xl */
+  font-weight: 500; /* font-medium */
+  color: #475569; /* text-slate-600 */
+  margin-bottom: 1.5rem; /* space-y-6 approximation */
+}
+
+.name-title {
+  font-size: 3.75rem; /* text-5xl */
+  font-weight: 800; /* font-extrabold */
+  color: #0f172a; /* text-slate-900 */
+  letter-spacing: -0.025em; /* tracking-tight */
+  line-height: 1;
+  margin-bottom: 1rem;
+}
+
+@media (min-width: 768px) {
+  .name-title {
+    font-size: 3.75rem; 
+  }
+}
+
+.job-title {
+  font-size: 1.5rem; /* text-2xl */
+  font-weight: 700; /* font-bold */
+  color: #4f46e5; /* text-indigo-600 */
+  margin-bottom: 1rem;
+}
+
+.description {
+  font-size: 1.125rem; /* text-lg */
+  color: #64748b; /* text-slate-500 */
+  line-height: 1.625; /* leading-relaxed */
+  max-width: 28rem; /* max-w-md */
+  margin-bottom: 1.5rem;
+}
+
+/* بخش آیکون‌های اجتماعی */
+.social-links {
+  display: flex;
+  gap: 1.25rem; /* space-x-5 */
+  font-size: 1.5rem; /* text-2xl */
+  color: #64748b; /* text-slate-500 */
+  padding-top: 0.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.social-icon {
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+
+.social-icon:hover { color: #0f172a; } /* Default hover */
+.fa-linkedin:hover { color: #1d4ed8; } /* blue-700 */
+.fa-twitter:hover { color: #60a5fa; } /* blue-400 */
+.fa-envelope:hover { color: #f43f5e; } /* rose-500 */
+
+/* بخش دکمه‌ها */
+.button-group {
+  display: flex;
+  gap: 1rem; /* space-x-4 */
+  padding-top: 1.5rem;
+}
+
+.btn {
+  padding: 0.875rem 2rem; /* py-3.5 px-8 */
+  border-radius: 1rem; /* rounded-2xl */
+  font-weight: 600; /* font-semibold */
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border: none;
+  font-size: 1rem;
+}
+
+.btn-primary {
+  background-color: #4f46e5; /* bg-indigo-600 */
+  color: white;
+  box-shadow: 0 4px 14px 0 rgba(79, 70, 229, 0.39); /* shadow-md shadow-indigo-200 */
+}
+
+.btn-primary:hover {
+  background-color: #4338ca; /* bg-indigo-700 */
+}
+
+.btn-secondary {
+  background-color: transparent;
+  border: 2px solid #e0e7ff; /* border-indigo-100 */
+  color: #4f46e5; /* text-indigo-600 */
+}
+
+.btn-secondary:hover {
+  background-color: #eef2ff; /* bg-indigo-50 */
+}
+
